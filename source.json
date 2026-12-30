@@ -1,0 +1,52 @@
+{
+  "name": "OneScript",
+  "description": {
+    "en": "Official scripts and widgets.",
+    "zh-Hans": "官方脚本与小组件。"
+  },
+  "iconURL": "https://raw.githubusercontent.com/sionnx/onescript-gallery/main/icon.png",
+  "projects": [
+    {
+      "id": "weather",
+      "name": {
+        "en": "Weather",
+        "zh-Hans": "天气"
+      },
+      "description": {
+        "en": "Current temperature and today's high and low from the free Open-Meteo API, right on your Home Screen.",
+        "zh-Hans": "用免费的 Open-Meteo API 在主屏幕上显示当前气温和今天的最高、最低气温。"
+      },
+      "glyph": "cloud.sun.fill",
+      "color": "blue",
+      "version": "1.0.2",
+      "downloadURL": "https://github.com/sionnx/onescript-gallery/releases/download/weather%401.0.2/weather-1.0.2.zip",
+      "screenshots": {
+        "widget": [
+          "https://raw.githubusercontent.com/sionnx/onescript-gallery/main/projects/weather/images/widget-light.webp",
+          "https://raw.githubusercontent.com/sionnx/onescript-gallery/main/projects/weather/images/widget-dark.webp"
+        ]
+      }
+    },
+    {
+      "id": "year-progress",
+      "name": {
+        "en": "Year Progress",
+        "zh-Hans": "年度进度"
+      },
+      "description": {
+        "en": "See how much of the year has passed on the Home Screen and Lock Screen.",
+        "zh-Hans": "在主屏幕和锁屏上查看今年已经过去了多少。"
+      },
+      "glyph": "calendar.default.fill",
+      "color": "orange",
+      "version": "1.0.3",
+      "downloadURL": "https://github.com/sionnx/onescript-gallery/releases/download/year-progress%401.0.3/year-progress-1.0.3.zip",
+      "screenshots": {
+        "widget": [
+          "https://raw.githubusercontent.com/sionnx/onescript-gallery/main/projects/year-progress/images/widget-light.webp",
+          "https://raw.githubusercontent.com/sionnx/onescript-gallery/main/projects/year-progress/images/widget-dark.webp"
+        ]
+      }
+    }
+  ]
+}
